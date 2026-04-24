@@ -1,0 +1,6 @@
+[submodule "apps/inventory"]
+	path = apps/inventory
+	url = https://github.com/AIIrondev/legendary-octo-garbanzo
+[submodule "apps/key-service"]
+	path = apps/key-service
+	url = https://github.com/AIIrondev/Key-service-Server
